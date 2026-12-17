@@ -1,0 +1,5 @@
+[
+  { "id": 10, "alt": "Mak", "filename": "obraz1.jpg", "category": 1, "downloads": 35 },
+  { "id": 11, "alt": "Lis", "filename": "obraz2.jpg", "category": 2, "downloads": 12 },
+  { "id": 12, "alt": "Tulipan", "filename": "obraz3.jpg", "category": 1, "downloads": 20 }
+]
